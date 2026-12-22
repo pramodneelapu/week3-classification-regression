@@ -1,0 +1,4 @@
+model,validation_accuracy
+Logistic Regression,1.0
+KNN (k=5),0.9722222222222222
+SVM (RBF),0.9722222222222222

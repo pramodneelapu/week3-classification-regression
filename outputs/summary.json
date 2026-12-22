@@ -1,0 +1,11 @@
+{
+  "classification": {
+    "selected_model": "Logistic Regression",
+    "test_accuracy": 0.9722222222222222
+  },
+  "regression": {
+    "selected_model": "Polynomial Regression (degree=2)",
+    "test_rmse": 2.317451234945514,
+    "test_r2": 0.9914833588736527
+  }
+}

@@ -1,0 +1,6 @@
+Selected model: Polynomial Regression (degree=2)
+Held-out test RMSE: 2.3175
+Held-out test R2: 0.9915
+
+Feature: one synthetic numeric input x.
+Target: continuous synthetic value y.
